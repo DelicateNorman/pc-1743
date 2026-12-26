@@ -1,0 +1,7 @@
+Height polynomial and projective model verified.
+Boxes verified: 68800
+Upper bound rounded up at 1e-8: 13553333 / 100000000
+10 projective planes, minimum squared value 26081449/189062500
+5000 height intervals passed
+Adaptive bound passed on 1559 retained boxes, largest score below 1359994229/10000000000
+Rejected raised PVM radius, transposed weights, false height bound and overstrong scalar test.
