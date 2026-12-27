@@ -16,3 +16,9 @@ python3 -B submission/test.py
 The first script verifies the finite arithmetic in the proof, including a rational grid with 68,800 boxes. The second checks the projective model by enumeration, certifies the height inequality by a separate interval method and recomputes the scalar exclusion with adaptive subdivision. It also runs four failure controls. The proofs reducing the quantum question to those tests are analytic. No platform checker is designated.
 
 OpenAI Codex (gpt-6.3-astra high) assisted research, proof development, writing and verification.
+
+## Development session
+
+[Redacted session](trace/session.jsonl) · [Manifest and omissions](trace/manifest.json)
+
+The 69 records include preliminary fits, unsuccessful relaxations, the moment constraint, grid refinement, both parts of the draft and the checks. Events 52, 57, 59 and 62 contain the initial verifier, manuscript and second program; 64 and 66 record the edits. The exported material reproduces the submitted proof source, both programs, work log and check output byte for byte after those edits. Event 67 includes the matching hashes of both programs, the source and the PDF. This is a partial pc-trace/1 export of the original development session, with UTC times. The final manuscript supersedes the drafts and exploratory calculations. The session contains archival commands, not instructions for reproduction. Unrelated tasks, private data, internal context and separate reviews are excluded. OpenAI Codex (gpt-6.3-astra xhigh) prepared and checked this export.
